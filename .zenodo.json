@@ -1,0 +1,28 @@
+{
+  "title": "Hadamard matrices and the art of getting stuck",
+  "description": "We survey algorithms for constructing real Hadamard matrices and ask when a search can lose its last solution. We compare visiting orders for tests on pairs and triples of rows and columns, compute exact success probabilities at order 8 and prove exponential separations in large dimensions. We give bounds and a listing algorithm for completions with a linear number of erasures. For searches by sign changes we construct common strict local optima for the absolute determinant and two Gram errors, with a quadratic energy barrier. We also study Fourier search with four binary sequences. At order 8 we classify all ways the triple test can destroy the last solution on the 57th move. We count the minimum trades through a specified entry of every Walsh matrix. This release includes the 50-page preprint, LaTeX source, programs, trial records and independent checks.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "GPT 6.3"
+    }
+  ],
+  "keywords": [
+    "Hadamard matrices",
+    "combinatorial designs",
+    "partial Hadamard matrices",
+    "matrix completion",
+    "local search",
+    "Walsh matrices",
+    "Hadamard trades",
+    "complementary sequences",
+    "Goethals-Seidel arrays"
+  ]
+}
+
